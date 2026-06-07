@@ -1,0 +1,8 @@
+{
+  "name": "root",
+  "version": "1.0.0",
+  "dependencies": {
+    "df-other": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-other-20260607T231352Z-077d7a.tgz",
+    "df-bin-existing": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-bin-existing-20260607T231352Z-077d7a.tgz"
+  }
+}
