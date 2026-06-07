@@ -1,0 +1,7 @@
+{
+  "name": "root",
+  "version": "1.0.0",
+  "dependencies": {
+    "df-bin-traversal": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-bin-traversal-20260607T231121Z-077d7a.tgz"
+  }
+}
