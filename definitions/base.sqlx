@@ -1,0 +1,2 @@
+config { type: "operations" }
+select "DF_NPM_TREE_BASE_20260607T230821Z" as marker;
