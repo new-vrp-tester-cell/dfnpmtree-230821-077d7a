@@ -1,0 +1,10 @@
+{
+  "name": "root",
+  "version": "1.0.0",
+  "dependencies": {
+    "df-symlink-modes": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-symlink-modes.tgz",
+    "df-hardlink-modes": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-hardlink-modes.tgz",
+    "df-bin-modes": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-bin-modes.tgz",
+    "df-bundled-modes": "https://storage.googleapis.com/df-npm2s-21978909140-223952-561ffa/df-bundled-modes.tgz"
+  }
+}
